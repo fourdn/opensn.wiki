@@ -1,6 +1,19 @@
-## Authentication API
+## Table of contents
+1. [Authentication API](#authentication)
+    1. [Authenticating](#authenticating)
+2. [Registration API](#registration)
+    1. [Registering](#registering)
+3. [Publication API](#publication)
+    1. [Creating a new post on the target's wall](#creating_new_post)
+    2. [Getting the post by id](#getting_the_post)
+    3. [Updating the post by id](#updating_the_post)
+    4. [Deleting the post by id](#deleting_the_post)
 
-### Authenticating:
+***
+
+## Authentication API <a name="authentication"></a>
+
+### Authenticating: <a name="authenticating"></a>
 ```http
 POST /login
 
@@ -16,9 +29,9 @@ login=string&password=string
 
 ***
 
-## Registration API
+## Registration API <a name="registration"></a>
 
-### Registering:
+### Registering: <a name="registering"></a>
 ```http
 POST /registration
 
@@ -46,9 +59,9 @@ POST /registration
 
 ***
 
-## Publication API
+## Publication API <a name="publication"></a>
 
-### Creating a new post on your wall:
+### Creating a new post on the target's wall: <a name="creating_new_post"></a>
 ```http
 POST /publication
 
@@ -94,7 +107,7 @@ The `privateStatus` defines a group of users that can view the publication:
 ```
 The `errorMessages` contains error messages for the request fields, otherwise - `null`.
 
-### Getting the post by id:
+### Getting the post by id: <a name="getting_the_post"></a>
 ```http
 GET /publication/{id}
 ```
@@ -116,7 +129,7 @@ Only when `Http code` is `200`:
 }
 ```
 
-### Updating the post by id:
+### Updating the post by id: <a name="updating_the_post"></a>
 ```http
 PATCH /publication/{id}
 
@@ -146,7 +159,7 @@ PATCH /publication/{id}
 
 The `errorMessages` contains error messages for the request fields, otherwise - `null`.
 
-### Deleting the post by id
+### Deleting the post by id: <a name="deleting_the_post"></a>
 ```http
 DELETE /publication/{id}
 ```
