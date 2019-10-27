@@ -118,6 +118,7 @@ GET /publication/{id}
 |-----------|-------------|
 |    200    | OK |
 |    403    | User does not have read permission |
+|    404    | Publication with such id does not exist |
 
 Only when `Http code` is `200`:
 ```json
@@ -146,6 +147,7 @@ PATCH /publication/{id}
 |    200    | Publication updated |
 |    400    | One (or more) of the fields has an irregular value |
 |    403    | User does not have permission to update the publication |
+|    404    | Publication with such id does not exist |
 
 ```json
 {
@@ -170,3 +172,5 @@ DELETE /publication/{id}
 |-----------|-------------|
 |    200    | Publication deleted |
 |    403    | User does not have permission to delete the publication |
+|    404    | Publication with such id does not exist |
+
