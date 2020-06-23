@@ -17,7 +17,7 @@
 ```http
 POST /login
 
-login=string&password=string
+username=string&password=string
 ```
 **Responses:**
 
